@@ -1,12 +1,12 @@
 ### Hi, I'm Leo Kwan
 
-I build things and I'm honest about what breaks.
+I build mobile apps, backend systems, voice tooling, and developer infrastructure, and I am honest about what breaks.
 
-Most of my recent work is AI tooling at [@firstbitelabsllc](https://github.com/firstbitelabsllc) — small, local-first tools for the problems AI coding actually creates:
+I build [Resplit](https://www.resplit.app) and maintain open-source tools at [@firstbitelabsllc](https://github.com/firstbitelabsllc) across Go, Swift, TypeScript, Python, and Cloudflare Workers:
 
-- 🔁 [**Shadow**](https://github.com/firstbitelabsllc/shadow) — your AI agents keep losing work when a session dies. Shadow gives them one durable plan, atomic claims, and proof before anything is called done. Git, Bash, Python. No daemon, no cloud.
-- 📚 [**Claudux**](https://github.com/firstbitelabsllc/claudux) — docs that update when the code changes, using your own Claude/Codex CLI, without touching the sections you wrote yourself.
-- 📦 [**Skillbox**](https://github.com/firstbitelabsllc/skillbox) — one reviewed SKILL.md source, mounted across Claude Code, Codex, and Cursor without copying.
-- 🛫 [**Takeoff**](https://github.com/leojkwan/takeoff) — turns a release claim into a deterministic local proof pass.
+- [**Resplit FX**](https://github.com/firstbitelabsllc/resplit-fx): Multi-source daily FX rate publisher and static-first Cloudflare Worker gateway covering 166 currencies. Built with a Go 2-of-N quorum publisher, hourly Cloudflare Cron reconciliation, and an OpenAPI 3.1 read layer.
+- [**Voice Debug Harness**](https://github.com/firstbitelabsllc/voice-debug-harness): Deterministic offline microphone testing for browser voice apps. Injects WAV fixtures into Chromium's `getUserMedia()` under Playwright and measures signal energy without a live mic.
+- [**Skillbox**](https://github.com/firstbitelabsllc/skillbox): Zero-dependency Python tool that mounts one Git-backed `SKILL.md` repository across Claude Code, Codex, Cursor, and other coding agents with fail-closed symlinks and SHA-256 parity checks.
+- [**Claudux**](https://github.com/firstbitelabsllc/claudux): Keeps VitePress documentation in sync with code changes using your local Claude Code or Codex CLI while preserving pinned hand-written sections byte-for-byte.
 
 I write at [leojkwan.com](https://leojkwan.com).
